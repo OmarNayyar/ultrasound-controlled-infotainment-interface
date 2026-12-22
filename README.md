@@ -2,7 +2,7 @@
 
 **Python · PyQt6 · Serial communication · Embedded systems**
 
-This university prototype maps ultrasonic gesture labels from a serial connection to media controls and simulated calls. Keyboard controls let you explore the interface without the sensor hardware.
+I built this PyQt6 dashboard for an embedded systems course. It reads gesture labels over a serial connection and uses them to control media playback and simulated calls. You can also try it with a keyboard.
 
 [Installation](#installation) · [Run the demo](#how-to-run) · [Hardware and interface](#screenshots) · [Limitations](#limitations)
 
@@ -78,48 +78,47 @@ If no serial device is connected, the interface still opens and can be demonstra
 
 ## Screenshots
 
-
 ### Media Playback
 
 ![Media playback](assets/screenshots/media_playback.png)
 
-Track playback state with music controls driven through the same event flow used by keyboard and serial gesture input.
+Keyboard shortcuts and sensor gestures trigger the same playback controls.
 
 ### Incoming Call Simulation
 
 ![Incoming call](assets/screenshots/incoming_call.png)
 
-Incoming-call popup state used to demonstrate accept and reject interactions.
+The incoming call screen lets you accept or decline a simulated call.
 
 ### Active Call State
 
 ![Ongoing call](assets/screenshots/ongoing_call.png)
 
-In-call screen with timer and call actions after an incoming call is accepted.
+The active call screen shows the timer and call controls.
 
 ### Hardware and System Context
 
 ![Hardware setup](assets/screenshots/hardware_setup.png)
 
-Prototype hardware setup used to drive the gesture-based interaction demo.
+The sensor setup used in the demo.
 
 ![Circuit schematic](assets/screenshots/circuit_schematic.png)
 
-Circuit-level view of the embedded setup behind the interface prototype.
+Circuit diagram for the sensor interface.
 
 ### Final Prototype View
 
 ![Final prototype](assets/screenshots/final_prototype.png)
 
-Combined project view showing the software and hardware concept as a finished course prototype.
+The assembled prototype with the dashboard running.
 
 ## Project Background
 
-The interface concept was inspired by systems such as BMW iDrive and adapted into a university embedded systems project. The goal was to explore how ultrasonic sensing and simple gesture recognition could control a software UI in a clear, testable way.
+I took inspiration from BMW iDrive and explored how a driver could navigate a dashboard using simple hand gestures.
 
 ## Limitations
 
-- Gesture recognition logic is expected to arrive through serial input and is not implemented as signal processing inside this repository
+- The app expects gesture labels over serial. It does not classify raw sensor signals.
 - The calling and music experiences are simulations intended for interaction demos
 - The current implementation uses a lightweight global-state approach to keep the project easy to follow
 - Audio assets included here are demonstration media and may need replacement if you want fully original distribution-ready content
@@ -129,11 +128,9 @@ The interface concept was inspired by systems such as BMW iDrive and adapted int
 - Replace simulated gesture labels with documented firmware-side gesture classification
 - Add a small settings panel for selecting serial ports at runtime
 - Refactor state handling into a more structured model-controller design
-- Add a short demo video or animated GIF for faster portfolio review
+- Record a short demo showing how gestures map to controls
 - Document the hardware wiring and sensor calibration process
 
 ## Author
 
 Omar Nayyar
-
-If you use this project as a reference, please keep the academic origins and prototype scope in mind.
