@@ -1,10 +1,12 @@
 # Ultrasound-Controlled Infotainment Interface
 
-A PyQt6 desktop prototype inspired by rotary and gesture-based in-car infotainment systems. The project connects a serial-based ultrasonic gesture input stream to a media and calling interface, demonstrating how simple embedded sensing can drive a human-machine interface.
+**Python · PyQt6 · Serial communication · Embedded systems**
 
-## Overview
+This university prototype maps ultrasonic gesture labels from a serial connection to media controls and simulated calls. Keyboard controls let you explore the interface without the sensor hardware.
 
-This project was originally developed as a university embedded systems project and has been cleaned up for portfolio presentation without changing the core concept. It focuses on UI behavior, serial communication, and interaction mapping rather than production automotive integration.
+[Installation](#installation) · [Run the demo](#how-to-run) · [Hardware and interface](#screenshots) · [Limitations](#limitations)
+
+![Main interface](assets/screenshots/home.png)
 
 ## Key Features
 
@@ -76,11 +78,6 @@ If no serial device is connected, the interface still opens and can be demonstra
 
 ## Screenshots
 
-### Main Interface
-
-![Main interface](assets/screenshots/home.png)
-
-Default infotainment view showing the navigation panel, media controls, and dashboard-style layout.
 
 ### Media Playback
 
